@@ -1,6 +1,6 @@
-# Adidas Sales Analysis Dashboard w/ Power BI
+# Adidas Sales Analysis Dashboard / Power BI
 
-![adidas (2)](/adidas%20(2).png)
+![ Adidas_Dashboard](/Adidas_Dashboard.png)
 
 ## Introduction
 
@@ -31,13 +31,13 @@ This project was a journey through key Power BI features. Here's a look at what 
 
 ### Sales Performance Overview
 
-![adidas (2)](/adidas%20(2).png)
+![ Adidas_Dashboard](/Adidas_Dashboard.png)
 
 This is your mission control for Adidas US sales performance. It showcases headline KPIs — **$900M in Total Sales, $332M Operating Profit, 2M Units Sold, $45 Avg. Price per Unit, and a 42% Operating Margin** — giving decision-makers an instant read on overall business health.
 
 ### Monthly, Regional & Product Breakdown
 
-![adidas (2)](/adidas%20(2).png)
+![ Adidas_Dashboard](/Adidas_Dashboard.png)
 
 This is the analytical layer. Sales peak at **$95M in July** and dip to **$57M in February**, revealing clear seasonality. The **West region leads all regions at 30%**, **Men's Street Footwear tops all products at $209M**, and **West Gear is the #1 retail partner at $243M** — all explorable through interactive slicers and cross-filtering.
 
